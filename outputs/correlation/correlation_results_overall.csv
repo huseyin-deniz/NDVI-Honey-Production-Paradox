@@ -1,0 +1,10 @@
+NDVI_Variable,Production_Variable,Pearson_r,Pearson_p_value,Spearman_r,Spearman_p_value,N_samples,Significance_Pearson,Significance_Spearman
+Weighted Avg NDVI,Production (tons),-0.2277,0.1816,-0.2973,0.0783,36,Not Significant,Not Significant
+Weighted Avg NDVI,Farm Count,-0.2883,0.0881,-0.2435,0.1524,36,Not Significant,Not Significant
+Weighted Avg NDVI,Production per Farm (tons),-0.0437,0.8,-0.0466,0.7873,36,Not Significant,Not Significant
+High NDVI Ratio (%),Production (tons),-0.6367,0.0,-0.7194,0.0,36,Significant,Significant
+High NDVI Ratio (%),Farm Count,-0.5597,0.0004,-0.588,0.0002,36,Significant,Significant
+High NDVI Ratio (%),Production per Farm (tons),-0.2372,0.1637,-0.347,0.0381,36,Not Significant,Significant
+Total Area (ha),Production (tons),0.4784,0.0032,0.4852,0.0027,36,Significant,Significant
+Total Area (ha),Farm Count,0.7954,0.0,0.6694,0.0,36,Significant,Significant
+Total Area (ha),Production per Farm (tons),-0.2378,0.1625,-0.3866,0.0198,36,Not Significant,Significant

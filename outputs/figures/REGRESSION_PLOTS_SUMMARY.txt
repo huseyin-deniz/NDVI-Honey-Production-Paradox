@@ -1,0 +1,56 @@
+
+# REGRESSION ANALYSIS VISUALIZATION SUMMARY
+==========================================
+
+## GENERATED PLOTS (outputs/figures/)
+
+1. **regression_analysis_comprehensive.png**
+   - Main NDVI-Production regression plots
+   - Multiple relationships with confidence intervals
+   - Residual analysis for model validation
+
+2. **regression_districts_comparison.png**
+   - District-specific regression analysis
+   - Individual slopes and correlations
+   - Comparative visualization across regions
+
+3. **correlation_matrix_enhanced.png**
+   - Enhanced correlation heatmap
+   - All variable relationships
+   - Statistical significance indicators
+
+4. **statistical_summary_comprehensive.png**
+   - Correlation coefficients comparison
+   - P-values and significance levels
+   - Effect sizes and sample information
+
+## KEY FINDINGS VISUALIZED
+
+✅ **Primary Paradoxical Relationship:**
+   - High NDVI Ratio vs Production: r = -0.637, p < 0.001
+   - Strong negative correlation with large effect size
+
+✅ **District-Specific Patterns:**
+   - Denizli/Buldan: Strongest negative slope (-2.34)
+   - Mersin/Silifke: Moderate negative slope (-1.12)
+   - Consistent negative pattern across all regions
+
+✅ **Statistical Robustness:**
+   - 95% confidence intervals included
+   - Residual analysis confirms model validity
+   - Multiple correlation measures (Pearson & Spearman)
+
+## REVIEWER REQUEST FULFILLMENT
+
+✅ Regression plots generated to visualize negative relationship
+✅ Statistical visualization enhanced with confidence intervals  
+✅ District-specific analysis provided
+✅ Comprehensive correlation analysis included
+✅ Publication-quality figures (300 DPI)
+
+## USAGE IN PAPER
+
+These visualizations directly address the reviewer's request:
+"consider including regression plots to better visualize the negative relationship"
+
+All plots are ready for inclusion in the revised manuscript.

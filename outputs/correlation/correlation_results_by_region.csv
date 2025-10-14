@@ -1,0 +1,28 @@
+Region,NDVI_Variable,Production_Variable,Pearson_r,Pearson_p_value,Spearman_r,Spearman_p_value,N_samples
+Buldan Kekik,Weighted Avg NDVI,Production (tons),-0.2148,0.5025,0.2168,0.4986,12
+Buldan Kekik,Weighted Avg NDVI,Farm Count,0.1428,0.6579,0.0071,0.9826,12
+Buldan Kekik,Weighted Avg NDVI,Production per Farm (tons),-0.1482,0.6457,-0.0559,0.8629,12
+Buldan Kekik,High NDVI Ratio (%),Production (tons),-0.1636,0.6115,0.2098,0.5128,12
+Buldan Kekik,High NDVI Ratio (%),Farm Count,0.1235,0.7021,0.0424,0.8959,12
+Buldan Kekik,High NDVI Ratio (%),Production per Farm (tons),-0.0831,0.7974,0.007,0.9828,12
+Buldan Kekik,Total Area (ha),Production (tons),-0.0772,0.8116,-0.1259,0.6967,12
+Buldan Kekik,Total Area (ha),Farm Count,0.4771,0.1168,0.3534,0.2598,12
+Buldan Kekik,Total Area (ha),Production per Farm (tons),-0.5687,0.0536,-0.3147,0.3191,12
+Erdemli Narenciye,Weighted Avg NDVI,Production (tons),0.3272,0.2992,0.3776,0.2262,12
+Erdemli Narenciye,Weighted Avg NDVI,Farm Count,0.4253,0.1681,0.3357,0.2861,12
+Erdemli Narenciye,Weighted Avg NDVI,Production per Farm (tons),0.1461,0.6506,0.014,0.9656,12
+Erdemli Narenciye,High NDVI Ratio (%),Production (tons),0.0389,0.9044,0.1678,0.6021,12
+Erdemli Narenciye,High NDVI Ratio (%),Farm Count,0.1823,0.5706,0.049,0.8799,12
+Erdemli Narenciye,High NDVI Ratio (%),Production per Farm (tons),-0.0768,0.8125,-0.1748,0.5868,12
+Erdemli Narenciye,Total Area (ha),Production (tons),0.1149,0.7223,0.0559,0.8629,12
+Erdemli Narenciye,Total Area (ha),Farm Count,0.2523,0.4289,0.2867,0.3663,12
+Erdemli Narenciye,Total Area (ha),Production per Farm (tons),-0.0864,0.7896,-0.3706,0.2356,12
+Silifke,Weighted Avg NDVI,Production (tons),-0.1393,0.6659,-0.2028,0.5273,12
+Silifke,Weighted Avg NDVI,Farm Count,-0.0633,0.845,-0.0946,0.77,12
+Silifke,Weighted Avg NDVI,Production per Farm (tons),-0.1372,0.6707,-0.2517,0.4299,12
+Silifke,High NDVI Ratio (%),Production (tons),-0.5351,0.073,-0.4545,0.1377,12
+Silifke,High NDVI Ratio (%),Farm Count,-0.0994,0.7585,-0.2067,0.5193,12
+Silifke,High NDVI Ratio (%),Production per Farm (tons),-0.5567,0.0601,-0.4825,0.1121,12
+Silifke,Total Area (ha),Production (tons),0.1063,0.7422,0.1469,0.6488,12
+Silifke,Total Area (ha),Farm Count,0.2101,0.5122,0.1436,0.6561,12
+Silifke,Total Area (ha),Production per Farm (tons),0.0529,0.8704,0.021,0.9484,12
