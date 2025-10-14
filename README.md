@@ -37,26 +37,9 @@ This research project investigates the paradoxical relationship between satellit
 
 ## Project Structure (Paper-Aligned Organization)
 ```
-├── 📄 PAPER.MD                           # Main research paper
-├── 📄 PRESENTATION_SPEECH_SCRIPT.md      # FLOTECH-HONEY 2025 presentation
 ├── 📁 data/
 │   ├── sentinenteldatasperyearforareas/  # District-specific NDVI time series
 │   ├── tuik copy/                        # TÜİK honey production statistics
-│   └── processed/                        # Merged analysis datasets
-├── 📁 src/                               # Analysis codebase (paper-verified)
-│   ├── 🔬 analysis/                      # Statistical analysis & verification
-│   │   ├── paper_verification_analysis.py  # r=-0.637 validation
-│   │   ├── run_complete_analysis.py         # Main analysis pipeline
-│   │   └── verify_paper_findings.py         # Results verification
-│   ├── 📈 correlation/                   # Correlation analysis
-│   │   ├── correlation_analysis.py          # Pearson & Spearman analysis
-│   │   └── create_spearman_improved.py      # ρ=-0.719 analysis
-│   ├── 🎨 visualization/                 # Figure generation (Figure 1-5)
-│   │   ├── create_intensive_visuals.py      # Publication-quality plots
-│   │   ├── create_regression_plots_v2.py    # Regression analysis plots
-│   │   ├── create_simple_heatmaps.py        # Correlation matrices
-│   │   └── create_precision_framework.py    # Framework diagram
-│   └── 🔄 data_processing/              # Document & data processing
 ├── 📁 outputs/                          # Generated results
 │   ├── figures/                         # Publication figures (300 DPI)
 │   ├── tables/                          # Statistical results
@@ -66,11 +49,7 @@ This research project investigates the paradoxical relationship between satellit
 │   ├── figures/           # Publication-ready plots
 │   ├── tables/           # Statistical results tables
 │   └── reports/          # Generated analysis reports
-├── paper/
-│   ├── manuscript.md     # Research article draft
-│   ├── references.bib    # Bibliography
-│   └── supplementary/    # Additional materials
-└── requirements.txt      # Python dependencies
+
 ```
 
 ## Getting Started
