@@ -1,76 +1,96 @@
-# NDVI-Honey Production Paradox: A Satellite-Based Assessment of Turkish Beekeeping Regions (2013-2024)
+# NDVI–Honey Production Paradox: A Satellite-Based Assessment of Turkish Beekeeping Regions (2013–2024)
 
-## Project Overview
-This research project investigates the paradoxical relationship between satellite-derived vegetation indices (NDVI) and honey production in Turkish beekeeping regions. Using 12 years of Sentinel-2 imagery and Turkish Statistical Institute (TÜİK) honey production records, the study reveals a **strong negative correlation (r = -0.637, p < 0.001)** between high NDVI values and honey production, challenging conventional remote sensing assumptions in apiculture.
+This research project investigates the paradoxical relationship between satellite-derived vegetation indices (**NDVI**) and honey production across major Turkish beekeeping regions. Combining **12 years of Sentinel-2 imagery** with **Turkish Statistical Institute (TÜİK)** honey production records (2013–2024), the study uncovers a **statistically significant negative correlation** between high NDVI values and honey yield, challenging the conventional *"greener is better"* assumption in remote-sensing-assisted apiculture.
 
-## Research Objectives  
-1. **NDVI-Production Paradox Investigation**: Analyze unexpected negative correlation between vegetation health and honey yields
-2. **Multi-District Analysis**: Compare 4 major honey-producing districts (Denizli/Buldan, Kırklareli/Lüleburgaz, Mersin/Erdemli, Mersin/Silifke)
-3. **Precision Beekeeping Framework**: Develop optimal vegetation thresholds rather than maximum greenness paradigm
-4. **Statistical Validation**: Employ both Pearson and Spearman correlation analysis with 48 data points
-5. **Scientific Publication**: FLOTECH-HONEY 2025 conference proceedings and peer-review submission
+---
 
-## Methodology
-- **Satellite Data**: Sentinel-2 Level-2A NDVI processing via Google Earth Engine
-- **Agricultural Statistics**: TÜİK honey production data (2013-2024) across Turkish provinces  
-- **Statistical Analysis**: Pearson correlation, linear regression, significance testing
-- **Visualization**: Publication-quality plots, temporal trends, correlation matrices
+## Key Findings
 
-## Key Findings (Published Results)
-- **🚨 PARADOX DISCOVERED**: Strong negative correlation between NDVI and honey production
-  - **Pearson r = -0.637*** (p < 0.001)
-  - **Spearman ρ = -0.719*** (p < 0.001)
-- **📊 Statistical Power**: 48 data points (4 districts × 12 years) with robust significance
-- **🎯 Regional Contrasts**: 
-  - **Erdemli SUCCESS**: +207% production increase (optimal NDVI range)
-  - **Kırklareli PARADOX**: +129% enterprises, -63% production, -84% productivity
-- **🌱 NDVI Trends**: All regions show positive vegetation trends (1.0-3.4% increase)
-- **🔬 Precision Beekeeping**: New paradigm emphasizing optimal vs. maximum vegetation thresholds
+| Metric / Finding | Result |
+| --- | --- |
+| **Pearson Correlation** | `r = -0.637***` (`p < 0.001`) |
+| **Spearman Rank Correlation** | `ρ = -0.719***` (`p < 0.001`) |
+| **Sample Size** | `n = 48` (4 major beekeeping districts × 12 years) |
+| **Study Regions** | Denizli (Buldan), Kırklareli (Lüleburgaz), Mersin (Erdemli), Mersin (Silifke) |
+| **Regional Contrast** | **Erdemli:** `+207%` production growth in optimal NDVI range vs. **Kırklareli:** `+129%` enterprises, `-63%` production, `-84%` productivity |
+| **Vegetation Trend** | All 4 districts show positive NDVI trends (`+1.0%` to `+3.4%`) |
 
-## Technology Stack
-- **Python 3.9+**: Primary analysis environment
-- **Google Earth Engine**: Satellite data processing platform
-- **Pandas/NumPy**: Data manipulation and statistical analysis
-- **Matplotlib/Seaborn**: Scientific visualization and plotting
-- **Jupyter Notebooks**: Interactive analysis and documentation
-- **GDAL/Rasterio**: Geospatial data processing (optional)
+### Visual Highlights
 
-## Project Structure (Paper-Aligned Organization)
-```
-├── 📁 data/
-│   ├── sentinenteldatasperyearforareas/  # District-specific NDVI time series
-│   ├── tuik copy/                        # TÜİK honey production statistics
-├── 📁 outputs/                          # Generated results
-│   ├── figures/                         # Publication figures (300 DPI)
-│   ├── tables/                          # Statistical results
-│   └── correlation/                     # Correlation analysis outputs
-└── 📁 paper/                            # Paper-related documents
+![Study Areas Performance Map](outputs/figures/turkey_study_areas_performance_map.png)
+
+![Optimal NDVI Concept](outputs/figures/optimal_ndvi_concept.png)
+
+> Full written analysis is available in [outputs/reports/comprehensive_analysis_report.md](outputs/reports/comprehensive_analysis_report.md).
+
+---
+
+## Repository Structure
+
+```text
+NDVI-Honey-Production-Paradox/
+├── data/
+│   ├── sentinenteldatasperyearforareas/   # District-level Sentinel-2 NDVI time series (2013–2024)
+│   └── tuik copy/                         # TÜİK honey production statistics
+├── sentinel/
+│   └── sentinel_ndvi_analyzer.py          # Sentinel-2 NDVI temporal & class-area analysis
+├── tuik/
+│   └── tuik_production_analyzer.py        # TÜİK production & efficiency analysis
 ├── outputs/
-│   ├── figures/           # Publication-ready plots
-│   ├── tables/           # Statistical results tables
-│   └── reports/          # Generated analysis reports
-
+│   ├── correlation/                       # Overall & regional correlation tables and heatmaps
+│   ├── figures/                           # Publication-ready figures (300 DPI)
+│   ├── reports/                           # Comprehensive markdown analysis report
+│   ├── sentinel/                          # Processed NDVI summaries & temporal plots
+│   └── tuik/                              # District-level production summaries & plots
+└── requirements.txt
 ```
 
-## Getting Started
-1. **Environment Setup**: Install Python dependencies via `pip install -r requirements.txt`
-2. **Data Access**: Configure Google Earth Engine API access for satellite data
-3. **TÜİK Data**: Load official honey production statistics into `/data/tuik/`
-4. **Analysis**: Run Jupyter notebooks in sequence for complete analysis workflow
-5. **Results**: Generate publication outputs in `/outputs/` and `/paper/` directories
+---
+
+## Reproducing the Analysis
+
+### Prerequisites
+- Python `3.9+`
+
+### Setup & Run
+```bash
+git clone https://github.com/cicero06/NDVI-Honey-Production-Paradox.git
+cd NDVI-Honey-Production-Paradox
+
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+
+# Run Sentinel-2 NDVI analysis
+python sentinel/sentinel_ndvi_analyzer.py
+
+# Run TÜİK honey production analysis
+python tuik/tuik_production_analyzer.py
+```
+
+---
 
 ## Data Sources
-- **Sentinel-2**: ESA Copernicus satellite mission (2013-2024)
-- **TÜİK**: Turkish Statistical Institute agricultural production data
-- **Study Regions**: Mersin, Denizli, Kırklareli provinces
-- **Temporal Coverage**: 12-year analysis period with annual statistics
 
-## Expected Outcomes
-- Peer-reviewed research publication
-- Statistical validation of satellite monitoring for agriculture
-- Regional vegetation performance assessment framework
-- Integration methodology for multi-source agricultural data
-- Open-source analysis tools for similar research applications
+- **Sentinel-2 Level-2A:** ESA Copernicus satellite mission (2013–2024), processed via Google Earth Engine.
+- **TÜİK:** Turkish Statistical Institute official apiculture and honey production records (2013–2024).
 
-## Contact & Collaboration
-This research supports sustainable agriculture monitoring and precision farming applications across Turkey and similar Mediterranean agricultural systems.
+---
+
+## Citation
+
+If you reference this dataset, methodology, or findings in academic work, please cite:
+
+```bibtex
+@misc{deniz2025ndvihoneyparadox,
+  author       = {Deniz, H{\"u}seyin},
+  title        = {NDVI--Honey Production Paradox: A Satellite-Based Assessment of Turkish Beekeeping Regions (2013--2024)},
+  year         = {2025},
+  publisher    = {GitHub},
+  howpublished = {\url{https://github.com/cicero06/NDVI-Honey-Production-Paradox}}
+}
+```
+
+## Author & Contact
+
+- **Hüseyin Deniz** — [huseyindeniz.me](https://huseyindeniz.me/) · [GitHub (@cicero06)](https://github.com/cicero06) · `huseyinn.dnz@gmail.com`
