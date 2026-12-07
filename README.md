@@ -54,7 +54,7 @@ NDVI-Honey-Production-Paradox/
 
 ### Setup & Run
 ```bash
-git clone https://github.com/cicero06/NDVI-Honey-Production-Paradox.git
+git clone https://github.com/huseyin-deniz/NDVI-Honey-Production-Paradox.git
 cd NDVI-Honey-Production-Paradox
 
 python3 -m venv .venv
@@ -87,10 +87,10 @@ If you reference this dataset, methodology, or findings in academic work, please
   title        = {NDVI--Honey Production Paradox: A Satellite-Based Assessment of Turkish Beekeeping Regions (2013--2024)},
   year         = {2025},
   publisher    = {GitHub},
-  howpublished = {\url{https://github.com/cicero06/NDVI-Honey-Production-Paradox}}
+  howpublished = {\url{https://github.com/huseyin-deniz/NDVI-Honey-Production-Paradox}}
 }
 ```
 
 ## Author & Contact
 
-- **Hüseyin Deniz** — [huseyindeniz.me](https://huseyindeniz.me/) · [GitHub (@cicero06)](https://github.com/cicero06) · `huseyinn.dnz@gmail.com`
+- **Hüseyin Deniz** — [huseyindeniz.me](https://huseyindeniz.me/) · [GitHub (@huseyin-deniz)](https://github.com/huseyin-deniz) · `huseyinn.dnz@gmail.com`
